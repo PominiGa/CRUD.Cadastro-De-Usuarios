@@ -1,4 +1,8 @@
 package com.pominiGabriel.CadastroDeUsuarios.dto;
 
-public class UsuarioResponseDTO {
-}
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+
+@Getter
+@AllArgsConstructor
+public class UsuarioResponseDTO {private Integer id;private String email;private String nome;}
